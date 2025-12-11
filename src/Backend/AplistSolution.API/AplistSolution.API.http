@@ -1,0 +1,6 @@
+@AplistSolution.API_HostAddress = http://localhost:5052
+
+GET {{AplistSolution.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
